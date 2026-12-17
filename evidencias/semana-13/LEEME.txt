@@ -1,0 +1,5 @@
+Semana 13 - Auditoría, Monitoreo de Eventos y Diagnóstico de Alertas
+Estudiante: Martínez Paredes David
+
+Archivo principal: semana13.html
+Contiene 10 Lecciones + 10 Infografías estilo Gamer.

@@ -1,0 +1,5 @@
+Semana 14 - Afinamiento y Optimización del Desempeño de Consultas (Tuning)
+Estudiante: Martínez Paredes David
+
+Archivo principal: semana14.html
+Contiene 3 Lecciones + 7 Módulos de optimización.
