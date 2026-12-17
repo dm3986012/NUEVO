@@ -1,0 +1,29 @@
+Trabajos Prácticos Interactivos - Base de Datos II
+Semanas 13 y 14
+Estudiante: Martínez Paredes David
+Universidad Peruana Los Andes - Ing. de Sistemas y Computación
+
+Contenido:
+- index.html          → Página principal con acceso a ambas semanas
+- semana13.html       → Auditoría, Monitoreo de Eventos y Diagnóstico de Alertas
+                        (10 Lecciones + 10 Infografías estilo Gamer)
+- semana14.html       → Afinamiento y Optimización del Desempeño de Consultas (Tuning)
+                        (3 Lecciones + 7 Módulos)
+
+Cómo ver:
+Abre index.html en el navegador. Todo funciona offline (HTML + CSS + JS puro).
+El progreso de los checkboxes se guarda en el navegador (localStorage).
+
+Temas Semana 13:
+- SQL Server Profiler, Extended Events
+- Estadísticas e Índices, Fragmentación
+- Transacciones ACID, Bloqueos y Concurrencia
+- Planes de Ejecución, Optimización T-SQL
+- Resource Governor
+
+Temas Semana 14:
+- Qué es Tuning, Procesamiento de consultas, Medición de rendimiento
+- Fundamentos, Diagnóstico de consultas lentas
+- Planes de ejecución, Optimización con índices
+- Reestructuración de consultas, Múltiples tablas
+- Consultas analíticas y agregaciones
