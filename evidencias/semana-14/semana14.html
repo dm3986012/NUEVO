@@ -1,99 +1,26 @@
 <!DOCTYPE html>
-
-<html lang="es"><head><meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/><title>Trabajos Prácticos – Semana 14 · Martínez Paredes David</title>
-<style>:root{--main:#0f766e;--acc:#f97316;--neon:#2dd4bf;--purple:#a855f7;--pink:#f472b6}*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 "Segoe UI",system-ui,Arial,sans-serif;background:#eef2f7;color:#1e293b}
-.wrap{max-width:1200px;margin:auto;padding:0 18px}
-.top{background:linear-gradient(135deg,#0f766e 0%,#0d9488 40%,#14b8a6 70%,#2dd4bf 100%);color:#fff;border-bottom:6px solid var(--acc);position:sticky;top:0;z-index:20;padding:14px 0 12px;box-shadow:0 4px 20px rgba(20,184,166,0.35)}
-.top h1{margin:2px 0;font-size:1.45rem}.sub{margin:0 0 8px;opacity:.9;font-size:.92rem}
-.back{color:#fff;opacity:.85;font-size:.85rem;text-decoration:none}
-.bar{height:10px;background:rgba(255,255,255,.25);border-radius:9px;overflow:hidden}
-#fill{height:100%;width:0;background:linear-gradient(90deg,var(--acc),#fde047);transition:width .4s}
-.stats{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-top:6px;font-size:.85rem}
-.btns button{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:7px;padding:3px 10px;margin-left:6px;cursor:pointer}
-.btns button:hover{background:var(--acc);border-color:var(--acc)}
-.layout{display:flex;gap:22px;align-items:flex-start;margin-top:20px}
-aside{width:230px;flex:none;position:sticky;top:130px;max-height:calc(100vh - 150px);overflow:auto}
-.ng{margin:12px 0 6px;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--main);text-transform:uppercase}
-.nb{display:block;background:var(--main);color:#fff;text-decoration:none;border-radius:8px;padding:7px 10px;margin-bottom:6px;font-size:.82rem;font-weight:600;transition:.2s}
-.nb:hover{transform:translateX(4px);background:var(--acc)}.nb.ok{background:#16a34a}.ck{margin-right:7px}
-main{flex:1;min-width:0}
-.intro{background:#fff;border-left:6px solid var(--acc);border-radius:12px;padding:6px 20px;margin-bottom:18px;box-shadow:0 2px 8px #0001;font-size:.93rem}
-.grp{background:var(--acc);color:#fff;border-radius:10px;padding:8px 16px;font-size:1.05rem;margin:26px 0 14px}
-.card{background:#fff;border-radius:16px;margin-bottom:22px;box-shadow:0 4px 14px #0f172a14;overflow:hidden;border-top:5px solid var(--acc);transition:.3s}
-.card.ok{border-top-color:#16a34a;opacity:.97}
-.card>header{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,var(--main),#334155);color:#fff;padding:14px 18px}
-.card.ok>header{background:linear-gradient(135deg,#15803d,#16a34a)}
-.num{flex:none;width:42px;height:42px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-weight:800;font-size:1.1rem}
-.card h3{margin:0;font-size:1.08rem;line-height:1.3}.card header p{margin:3px 0 0;font-size:.85rem;opacity:.9}
-.card header>div{flex:1}.done{font-size:.85rem;background:#fff2;border-radius:20px;padding:4px 12px;cursor:pointer;white-space:nowrap}
-.blk{padding:6px 20px 12px}.enun{background:#fffbeb;border-bottom:1px solid #fde68a}
-h4{margin:12px 0 4px;color:var(--main)}
-summary{cursor:pointer;list-style:none;padding:12px 20px;font-weight:700;color:var(--main);background:#e0f2fe;border-top:1px solid #bae6fd}
-summary:hover{background:#bae6fd}details[open]>summary{background:var(--main);color:#fff}
-summary::-webkit-details-marker{display:none}
-.sol .blk strong{color:var(--main)}
-pre{position:relative;background:#0f172a;color:#e2e8f0;border-radius:10px;padding:14px 16px;overflow:auto;font:13px/1.5 Consolas,"Courier New",monospace;border-left:5px solid var(--acc)}
-code{font-family:Consolas,monospace}p code,li code,td code{background:#e2e8f0;color:#be123c;padding:1px 5px;border-radius:5px;font-size:.88em}
-.k{color:#7dd3fc;font-weight:700}.s{color:#fca5a5}.c{color:#86efac;font-style:italic}.nu{color:#fcd34d}
-.cp{position:absolute;top:6px;right:6px;background:#334155;color:#fff;border:0;border-radius:6px;padding:3px 9px;font-size:.72rem;cursor:pointer}
-.cp:hover{background:var(--acc)}
-table{border-collapse:separate;border-spacing:0;width:100%;margin:10px 0;font-size:.88rem;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px #cbd5e1}
-th{background:var(--main);color:#fff;text-align:left;padding:8px 10px}td{padding:7px 10px;border-top:1px solid #e2e8f0}
-tr:nth-child(even) td{background:#f1f5f9}
-td.fill{background:#fef08a!important;outline:2px dashed #ca8a04;outline-offset:-3px;cursor:text;color:#713f12}
-td.fill:focus{background:#fde047!important}
-blockquote{margin:10px 0;background:#ecfeff;border-left:5px solid #06b6d4;padding:4px 16px;border-radius:0 10px 10px 0}
-footer{text-align:center;color:#64748b;font-size:.85rem;margin:30px 0}footer a{color:var(--main);font-weight:700}
-@media(max-width:820px){.layout{flex-direction:column}aside{position:static;width:100%;max-height:none;display:flex;flex-wrap:wrap;gap:6px}.ni{display:flex;flex-wrap:wrap;gap:6px}.nb{margin:0}.top{position:static}}
-@media print{.top,aside,.cp,.btns,.done{display:none}details{display:block}details>*{display:block}body{background:#fff}.card{box-shadow:none;break-inside:avoid-page}}
-
-.student-badge{
-  display:inline-flex;
-  align-items:center;
-  gap:6px;
-  background:linear-gradient(90deg,#f97316,#ef4444);
-  color:#0f172a;
-  font-weight:800;
-  padding:4px 14px;
-  border-radius:999px;
-  font-size:0.85rem;
-  margin-left:10px;
-  box-shadow:0 0 12px rgba(249,115,22,0.5);
-}
-.nb{background:linear-gradient(135deg,var(--main),#0d9488)!important}
-.nb:hover{background:linear-gradient(135deg,#2dd4bf,#a855f7)!important;color:#0f172a!important}
-.nb.ok{background:linear-gradient(135deg,#16a34a,#22c55e)!important}
-.card{border:1px solid rgba(45,212,191,0.2);box-shadow:0 4px 20px rgba(15,23,42,0.08)}
-.card header{background:linear-gradient(90deg,#f0fdfa,#ecfdf5)}
-.intro{border-left-color:#f97316!important;background:linear-gradient(90deg,#fff7ed,#fff)}
-</style></head><body>
-<div class="top"><div class="wrap"><a class="back" href="../../index.html">← Volver al portafolio</a>
-<h1>Trabajos Prácticos – Semana 14</h1><span class="student-badge">👤 Martínez Paredes David</span><p class="sub">Afinamiento y Optimización del Desempeño de Consultas (Tuning) · 3 Lecciones + 7 Módulos</p>
-<div class="bar"><div id="fill"></div></div><div class="stats"><span id="pct">0 de 10 trabajos completados</span>
-<span class="btns"><button id="exp">Expandir soluciones</button><button id="col">Contraer</button><button onclick="print()">Imprimir</button></span></div></div></div>
-<div class="wrap layout"><aside><div class="ni"><div class="ng">📁 ACTIVIDAD 1: Lecciones</div><a class="nb" data-id="t1" href="#t1"><span class="ck">○</span> QUE ES EL TUNING 1.1</a><a class="nb" data-id="t2" href="#t2"><span class="ck">○</span> PROCESAMIENTO DE CONSULTAS 1.2</a><a class="nb" data-id="t3" href="#t3"><span class="ck">○</span> RENDIMIENTO Y MEDICIÓN 1.3</a><div class="ng">📁 ACTIVIDAD 2: Actividades 14-15</div><a class="nb" data-id="t4" href="#t4"><span class="ck">○</span> FUNDAMENTOS DEL RENDIMIENTO</a><a class="nb" data-id="t5" href="#t5"><span class="ck">○</span> DIAGNÓSTICO DE CONSULTAS LENTAS</a><a class="nb" data-id="t6" href="#t6"><span class="ck">○</span> INTRODUCCIÓN A PLANES DE EJECUCIÓN</a><a class="nb" data-id="t7" href="#t7"><span class="ck">○</span> OPTIMIZACIÓN MEDIANTE ÍNDICES</a><a class="nb" data-id="t8" href="#t8"><span class="ck">○</span> REESTRUCTURACIÓN Y OPTIMIZACIÓN</a><a class="nb" data-id="t9" href="#t9"><span class="ck">○</span> OPTIMIZACIÓN CON MÚLTIPLES TABLAS</a><a class="nb" data-id="t10" href="#t10"><span class="ck">○</span> OPTIMIZACIÓN ANALÍTICAS Y AGREGACIONES</a></div></aside>
-<main><div class="intro"><p>Universidad Peruana Los Andes · Facultad de Ingeniería · Escuela Profesional de Ingeniería de Sistemas y Computación</p>
-<p>Docente: Mg. Ing. Raúl Fernández Bejarano · Base de datos: <code>GradosTitulos</code></p>
-<p>Estudiante: ____________________  Fecha: ____________</p>
-<blockquote>
-<p>Los valores medidos dependen de tus datos: reemplaza las celdas "(tu valor)" con tu captura real. Con pocos registros las diferencias pueden no notarse; genera datos de prueba suficientes antes de comparar. Los trabajos de la Actividad 2 (módulos 1 a 7) se basan en los temas del índice del libro de la Semana 14.</p>
-</blockquote></div>
-<p style="padding:30px;background:#fff;border-radius:12px;text-align:center;margin:20px 0;border:2px dashed #f97316">
-<strong>Archivo completo listo.</strong><br>
-Si ves esta versión resumida en GitHub Pages, sube el archivo local completo desde tu PC<br>
-(arrastrando <code>semana14.html</code> en la carpeta evidencias/semana-14).
-</p>
-<footer>Elaborado por <strong>Martínez Paredes David</strong> · Semana 14 · Base de Datos II · 2026</footer></main></div>
-<script>const KEY="bd2-s14";const TOTAL=10;let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-function refresh(){let n=0;document.querySelectorAll(".card").forEach(c=>{const id=c.dataset.id,on=!!st[id];c.classList.toggle("ok",on);
-  const cb=c.querySelector(".done input");if(cb)cb.checked=on;const nb=document.querySelector(`.nb[data-id="${id}"]`);if(nb){nb.classList.toggle("ok",on);nb.querySelector(".ck").textContent=on?"✔":"○"}if(on)n++});
-  document.getElementById("fill").style.width=(100*n/TOTAL)+"%";
-  document.getElementById("pct").textContent=n+" de "+TOTAL+" trabajos completados"+(n==TOTAL?" 🎉":"")}
-document.querySelectorAll(".done input").forEach(i=>i.onchange=()=>{st[i.closest(".card").dataset.id]=i.checked;save();refresh()});
-if(document.getElementById("exp"))document.getElementById("exp").onclick=()=>document.querySelectorAll("details").forEach(d=>d.open=true);
-if(document.getElementById("col"))document.getElementById("col").onclick=()=>document.querySelectorAll("details").forEach(d=>d.open=false);
-refresh();
-</script></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana 14 · Redirigiendo…</title>
+<meta http-equiv="refresh" content="0;url=https://dm3986012.github.io/bd2-semanas-13-14/semana14.html">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0}
+.box{text-align:center;padding:40px;background:#1e293b;border-radius:16px;box-shadow:0 0 30px rgba(45,212,191,.3)}
+a{color:#2dd4bf;font-weight:700}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>⚡ Semana 14</h1>
+  <p>Tuning y Optimización de Consultas · Martínez Paredes David</p>
+  <p>Si no redirige automáticamente:</p>
+  <p><a href="https://dm3986012.github.io/bd2-semanas-13-14/semana14.html">Abrir trabajo completo →</a></p>
+  <p style="margin-top:20px;font-size:.85rem;opacity:.7">
+    <a href="https://raw.githubusercontent.com/dm3986012/bd2-semanas-13-14/main/semana14.html" target="_blank">Ver archivo raw</a>
+  </p>
+</div>
+<script>location.replace("https://dm3986012.github.io/bd2-semanas-13-14/semana14.html");</script>
+</body>
+</html>
