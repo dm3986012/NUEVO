@@ -76,6 +76,12 @@ const EVIDENCIAS = {
     { act: 0, name: 'Mundo2_Leccion2.pdf', url: LOCAL + '/semana-11/Mundo2_Leccion2.pdf' },
     { act: 0, name: 'Mundo3_leccion3.pdf', url: LOCAL + '/semana-11/Mundo3_leccion3.pdf' },
     { act: 0, name: 'Mundo4_Leccion4.pdf', url: LOCAL + '/semana-11/Mundo4_Leccion4.pdf' }
+  ],
+  13: [
+    { act: 0, name: 'semana13.html', url: LOCAL + '/semana-13/semana13.html' }
+  ],
+  14: [
+    { act: 0, name: 'semana14.html', url: LOCAL + '/semana-14/semana14.html' }
   ]
 };
 
@@ -88,7 +94,9 @@ const PROYECTOS = [
   { n: 'Cadena Editorial', sem: [3, 4], sub: 'Empresa Informática', d: 'Modelado de una empresa editorial y datos de ejemplo para dar contexto a las relaciones entre sus entidades.', obj: 'Modelar entidades y relaciones con datos de ejemplo.', tec: ['Modelado', 'Relaciones', 'Datos de ejemplo'], repo: '', demo: '', doc: RAW + '/semana-03/2_Actividad2_CadenaEditorial_EmpresaInformatica.pdf' },
   { n: 'Lab Gaming · SQL Server', sem: [9], sub: 'Seguridad, Conectividad y Validación', d: 'Configuración de red, autenticación segura con menor privilegio y validación por capas del motor SQL Server (puerto 51433, login analista_upla).', obj: 'Dejar SQL Server seguro, estable y confiable para acceso remoto controlado.', tec: ['SQL Server', 'TCP/IP', 'Autenticación', 'Firewall', 'NETSTAT'], repo: '', demo: '', doc: LOCAL + '/semana-09/Modulo_1_Red_Gaming.html' },
   { n: 'Cyber Lab · Unidades 1-4', sem: [10], sub: 'Administración, Seguridad, Respaldos y Monitoreo', d: 'Informes de laboratorio de gestión de archivos, recuperación, identidades/permisos, automatización de backups con Agent y monitoreo de SQL Server.', obj: 'Documentar la operación segura y confiable de SQL Server (disponibilidad + confidencialidad + integridad).', tec: ['SQL Server', 'Backups', 'Agent', 'DBCC', 'Activity Monitor'], repo: '', demo: '', doc: LOCAL + '/semana-10/Unidad_1_y_2.pdf' },
-  { n: 'DB Quest · Mundos 1-4', sem: [11], sub: 'Autenticación, LOGIN/USER, Roles y Permisos', d: 'Ruta de seguridad en SQL Server: autenticación, creación de logins y usuarios, roles de base de datos y control de acceso con GRANT, DENY y REVOKE.', obj: 'Dominar el ciclo completo de identidades y permisos en SQL Server (mínimo privilegio).', tec: ['SQL Server', 'LOGIN', 'USER', 'Roles', 'GRANT/DENY'], repo: '', demo: '', doc: LOCAL + '/semana-11/Mundo1_Leccion1.pdf' }
+  { n: 'DB Quest · Mundos 1-4', sem: [11], sub: 'Autenticación, LOGIN/USER, Roles y Permisos', d: 'Ruta de seguridad en SQL Server: autenticación, creación de logins y usuarios, roles de base de datos y control de acceso con GRANT, DENY y REVOKE.', obj: 'Dominar el ciclo completo de identidades y permisos en SQL Server (mínimo privilegio).', tec: ['SQL Server', 'LOGIN', 'USER', 'Roles', 'GRANT/DENY'], repo: '', demo: '', doc: LOCAL + '/semana-11/Mundo1_Leccion1.pdf' },
+  { n: 'Auditoría & Monitoreo', sem: [13], sub: 'Profiler, XE, Índices, ACID, Resource Governor', d: 'Trabajos interactivos de auditoría, monitoreo de eventos y diagnóstico de alertas: Profiler, Extended Events, estadísticas, fragmentación, transacciones ACID, bloqueos, planes de ejecución y Resource Governor.', obj: 'Dominar el monitoreo y diagnóstico de SQL Server con herramientas prácticas.', tec: ['SQL Server', 'Profiler', 'Extended Events', 'Resource Governor'], repo: '', demo: LOCAL + '/semana-13/semana13.html', doc: LOCAL + '/semana-13/semana13.html' },
+  { n: 'Tuning & Optimización', sem: [14], sub: 'Rendimiento de consultas SQL', d: 'Afinamiento y optimización del desempeño de consultas: qué es Tuning, procesamiento de consultas, medición de rendimiento, planes de ejecución, índices y reestructuración de SQL.', obj: 'Optimizar consultas SQL y mejorar el rendimiento del motor.', tec: ['SQL Server', 'Tuning', 'Planes de ejecución', 'Índices'], repo: '', demo: LOCAL + '/semana-14/semana14.html', doc: LOCAL + '/semana-14/semana14.html' }
 ];
 const SKILLS = [
   { n: 'Java', cat: 'Lenguajes', lvl: 0, use: [] },
