@@ -7,7 +7,7 @@ const CONFIG = {
 const RAW = 'https://dm3986012.github.io/portafolio-_final-/actividades';
 const LOCAL = 'https://dm3986012.github.io/NUEVO/evidencias';
 const BD2 = 'https://raw.githack.com/dm3986012/bd2-semanas-13-14/main';
-const SEM15 = 'https://raw.githack.com/dm3986012/semana-15/main';
+const SEM15 = 'https://raw.githack.com/dm3986012/semana-15/main/SEMANA%2015';
 const EVIDENCIAS = {
   1: [
     { act: 0, name: 'actividad-1.html', url: RAW + '/semana-01/actividad-1.html' },
