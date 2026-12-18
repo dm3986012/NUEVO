@@ -1,0 +1,8 @@
+Semana 15 - Evidencias
+
+Archivos de misiones e infografías de la Semana 15.
+
+- Informe_Mision1_Alfa.html ... Informe_Mision7_Omega.html : Informes de las 7 misiones
+- INFO_1.html ... INFO_7.html : Infografías / módulos
+
+Subido desde SEMANA 15.zip
