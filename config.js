@@ -7,6 +7,7 @@ const CONFIG = {
 const RAW = 'https://dm3986012.github.io/portafolio-_final-/actividades';
 const LOCAL = 'https://dm3986012.github.io/NUEVO/evidencias';
 const BD2 = 'https://raw.githack.com/dm3986012/bd2-semanas-13-14/main';
+const SEM15 = 'https://raw.githack.com/dm3986012/semana-15/main';
 const EVIDENCIAS = {
   1: [
     { act: 0, name: 'actividad-1.html', url: RAW + '/semana-01/actividad-1.html' },
@@ -81,6 +82,22 @@ const EVIDENCIAS = {
   ],
   14: [
     { act: 0, name: 'semana14.html', url: BD2 + '/semana14.html' }
+  ],
+  15: [
+    { act: 0, name: 'Informe_Mision1_Alfa.html', url: SEM15 + '/Informe_Mision1_Alfa.html' },
+    { act: 0, name: 'Informe_Mision2_Bravo.html', url: SEM15 + '/Informe_Mision2_Bravo.html' },
+    { act: 0, name: 'Informe_Mision3_Charlie.html', url: SEM15 + '/Informe_Mision3_Charlie.html' },
+    { act: 0, name: 'Informe_Mision4_Delta.html', url: SEM15 + '/Informe_Mision4_Delta.html' },
+    { act: 0, name: 'Informe_Mision5_Echo.html', url: SEM15 + '/Informe_Mision5_Echo.html' },
+    { act: 0, name: 'Informe_Mision6_Foxtrot.html', url: SEM15 + '/Informe_Mision6_Foxtrot.html' },
+    { act: 0, name: 'Informe_Mision7_Omega.html', url: SEM15 + '/Informe_Mision7_Omega.html' },
+    { act: 1, name: 'INFO_1.html', url: SEM15 + '/INFO_1.html' },
+    { act: 1, name: 'INFO_2.html', url: SEM15 + '/INFO_2.html' },
+    { act: 1, name: 'INFO_3.html', url: SEM15 + '/INFO_3.html' },
+    { act: 1, name: 'INFO_4.html', url: SEM15 + '/INFO_4.html' },
+    { act: 1, name: 'INFO_5.html', url: SEM15 + '/INFO_5.html' },
+    { act: 1, name: 'INFO_6.html', url: SEM15 + '/INFO_6.html' },
+    { act: 1, name: 'INFO_7.html', url: SEM15 + '/INFO_7.html' }
   ]
 };
 
@@ -94,7 +111,8 @@ const PROYECTOS = [
   { n: 'Cyber Lab · Unidades 1-4', sem: [10], sub: 'Admin, Seguridad, Backups', d: 'Laboratorio de administración y monitoreo.', obj: 'Operación segura de SQL Server.', tec: ['SQL Server', 'Backups'], repo: '', demo: '', doc: LOCAL + '/semana-10/Unidad_1_y_2.pdf' },
   { n: 'DB Quest · Mundos 1-4', sem: [11], sub: 'Roles y Permisos', d: 'Autenticación, logins, roles y permisos.', obj: 'Dominar identidades en SQL Server.', tec: ['SQL Server', 'Roles'], repo: '', demo: '', doc: LOCAL + '/semana-11/Mundo1_Leccion1.pdf' },
   { n: 'Auditoría & Monitoreo', sem: [13], sub: 'Profiler, XE, Resource Governor', d: 'Trabajos interactivos de auditoría y monitoreo con Profiler, Extended Events, índices, ACID y Resource Governor.', obj: 'Dominar el monitoreo de SQL Server.', tec: ['SQL Server', 'Profiler', 'XE', 'Resource Governor'], repo: 'https://github.com/dm3986012/bd2-semanas-13-14', demo: BD2 + '/semana13.html', doc: BD2 + '/semana13.html' },
-  { n: 'Tuning & Optimización', sem: [14], sub: 'Rendimiento de consultas', d: 'Afinamiento y optimización de consultas SQL: Tuning, planes de ejecución, índices y reestructuración.', obj: 'Optimizar consultas SQL.', tec: ['SQL Server', 'Tuning', 'Índices'], repo: 'https://github.com/dm3986012/bd2-semanas-13-14', demo: BD2 + '/semana14.html', doc: BD2 + '/semana14.html' }
+  { n: 'Tuning & Optimización', sem: [14], sub: 'Rendimiento de consultas', d: 'Afinamiento y optimización de consultas SQL: Tuning, planes de ejecución, índices y reestructuración.', obj: 'Optimizar consultas SQL.', tec: ['SQL Server', 'Tuning', 'Índices'], repo: 'https://github.com/dm3986012/bd2-semanas-13-14', demo: BD2 + '/semana14.html', doc: BD2 + '/semana14.html' },
+  { n: 'Misiones de Rendimiento SQL', sem: [15], sub: 'Fundamentos y optimización', d: '7 misiones interactivas + 7 infografías sobre rendimiento de consultas SQL.', obj: 'Dominar fundamentos y optimización de consultas.', tec: ['SQL Server', 'Rendimiento', 'Tuning'], repo: 'https://github.com/dm3986012/semana-15', demo: SEM15 + '/Informe_Mision1_Alfa.html', doc: SEM15 + '/INFO_1.html' }
 ];
 const SKILLS = [
   { n: 'Java', cat: 'Lenguajes', lvl: 0, use: [] },
